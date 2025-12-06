@@ -6,7 +6,9 @@ R/library/
 
 # Ignorer les fichiers temporaires R
 *.Rmd
+*.Rproj
 .Rhistory
+.RData
 .Rproj.user/
 
 # Ignorer fichiers HTML/PDF générés
